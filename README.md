@@ -1,7 +1,7 @@
 # Pactester
 
 [![Pactester latest version](https://img.shields.io/pypi/v/pactester.svg)](https://pypi.org/project/pactester/)
-[![CI tests status](https://github.com/jvicg/pactester/actions/workflows/test.yml/badge.svg)](https://github.com/jvicg/pactester/actions/workflows/tests.yml)
+[![CI tests status](https://github.com/jcorgue/pactester/actions/workflows/test.yml/badge.svg)](https://github.com/jcorgue/pactester/actions/workflows/test.yml)
 [![Current available Python versions](https://img.shields.io/pypi/pyversions/pactester.svg)](https://pypi.org/project/pactester/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
@@ -30,7 +30,7 @@ Pactester can be installed using pip:
 pip install pactester
 ```
 
-Alternatively, you may download the wheel file from the [releases page](https://github.com/jvicg/pactester/releases/tag/v1.0.0).
+Alternatively, you may download the wheel file from the [releases page](https://github.com/jcorgue/pactester/releases).
 
 ## License
 

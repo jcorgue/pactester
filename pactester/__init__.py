@@ -12,7 +12,7 @@ try:
 except Exception:
     __version__ = "v1.0.0"
     __author__ = "Javier Correa Guerrero"
-    __email__ = "jcorreag@pm.me"
+    __email__ = "jcorgue@pm.me"
     __progname__ = "pactester"
     __progdesc__ = "Command-line tool to check proxy resolution using PAC files"
 

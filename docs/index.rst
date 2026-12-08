@@ -12,8 +12,8 @@ Release |version|.
     :target: https://pypi.org/project/pactester/
     :alt: Pactester latest version
     
-.. image:: https://github.com/jvicg/pactester/actions/workflows/test.yml/badge.svg
-    :target: https://github.com/jvicg/pactester
+.. image:: https://github.com/jcorgue/pactester/actions/workflows/test.yml/badge.svg
+    :target: https://github.com/jcorgue/pactester/actions/workflows/test.yml
     :alt: CI tests status
 
 .. image:: https://img.shields.io/pypi/pyversions/pactester.svg
@@ -21,7 +21,7 @@ Release |version|.
     :alt: Current available Python versions
 
 .. image:: https://img.shields.io/badge/License-GPLv3-blue.svg
-    :target: https://github.com/jvicg/pactester/blob/main/LICENSE
+    :target: https://github.com/jcorgue/pactester/blob/main/LICENSE
     :alt: License: GPL v3
 
 A CLI tool to easily test PAC/WPAD files.
@@ -40,7 +40,7 @@ It provides a straightforward command-line interface to check the outgoing proxy
 .. note::
 
    This documentation is a work in progress. If you find any errors or have suggestions, please open an issue on
-   `GitHub <https://github.com/jvicg/pactester/issues>`_.
+   `GitHub <https://github.com/jcorgue/pactester/issues>`_.
 
 Installation
 ------------
@@ -52,7 +52,7 @@ Pactester can be installed using pip:
    pip install pactester
 
 You can also download the wheel file from the
-`releases page <https://github.com/jvicg/pactester/releases>`_.
+`releases page <https://github.com/jcorgue/pactester/releases>`_.
 
 Features
 --------
@@ -71,4 +71,4 @@ License
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
 
 You are free to use, modify, and distribute this software under the terms of the license.  
-See the `LICENSE <https://github.com/jvicg/pactester/blob/main/LICENSE>`_ file for full details.
+See the `LICENSE <https://github.com/jcorgue/pactester/blob/main/LICENSE>`_ file for full details.
